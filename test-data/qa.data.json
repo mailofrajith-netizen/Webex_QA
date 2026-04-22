@@ -1,0 +1,16 @@
+{
+  "validUser": {
+    "email": "will_be_overridden_by_env@example.com",
+    "password": "will_be_overridden_by_env"
+  },
+  "invalidUser": {
+    "email": "invalid@example.com",
+    "password": "wrongpassword"
+  },
+  "productExamples": [
+    {
+      "name": "Test Product 1",
+      "price": "100"
+    }
+  ]
+}
